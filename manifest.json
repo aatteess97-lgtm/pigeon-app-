@@ -1,0 +1,11 @@
+{
+  "name": "Abtal Al-Hamam",
+  "short_name": "Pigeons",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#111827",
+  "theme_color": "#111827",
+  "dir": "rtl",
+  "lang": "ar"
+}
